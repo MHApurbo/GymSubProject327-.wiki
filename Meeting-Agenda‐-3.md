@@ -5,4 +5,4 @@
 
 * React components selected for UI 
 * Home page Testing 
-* Brainstorming on Backend selection & Database
+* Brainstorming on Backend selection & Databases

@@ -8,4 +8,5 @@
   const [members, setMembers] = useState<Member[]>
 
 ### variable: Snake Case 
-     const trainers
+     const trainer 
+      
